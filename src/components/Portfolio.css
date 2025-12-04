@@ -1,0 +1,129 @@
+.portfolio {
+  padding: 1.5rem;
+}
+
+.portfolio-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.portfolio-icon {
+  font-size: 1.5rem;
+}
+
+.portfolio-section {
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.portfolio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.empty-message {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 0.5rem;
+}
+
+.portfolio-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.portfolio-item:hover {
+  border-color: rgba(255, 215, 0, 0.2);
+}
+
+.portfolio-item.invested {
+  border-left: 3px solid var(--mint);
+}
+
+.portfolio-item.passed {
+  border-left: 3px solid var(--red);
+  opacity: 0.7;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.item-avatar {
+  font-size: 1.25rem;
+}
+
+.item-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.item-name {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.item-amount {
+  font-size: 0.75rem;
+  color: var(--red);
+}
+
+.item-category {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.item-status {
+  font-size: 1rem;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.item-status.success {
+  background: rgba(152, 255, 152, 0.2);
+  color: var(--mint);
+}
+
+.item-status.pending {
+  background: rgba(255, 215, 0, 0.2);
+  color: var(--gold);
+}
+
+.item-missed {
+  font-size: 1.25rem;
+}
+

@@ -1,0 +1,319 @@
+.pitch-card {
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.result-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(13, 40, 24, 0.95);
+  z-index: 10;
+  backdrop-filter: blur(5px);
+}
+
+.result-overlay.invest {
+  background: rgba(13, 60, 24, 0.95);
+}
+
+.result-overlay.pass {
+  background: rgba(60, 20, 20, 0.95);
+}
+
+.result-icon {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  animation: bounce 0.5s ease;
+}
+
+.result-text {
+  font-family: 'Mountains of Christmas', cursive;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 2px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+@keyframes bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.pitch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.elf-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.elf-avatar {
+  font-size: 3rem;
+  background: var(--bg-secondary);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--gold-dim);
+  box-shadow: var(--shadow-glow-gold);
+}
+
+.elf-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.elf-name {
+  font-family: 'Mountains of Christmas', cursive;
+  font-size: 1.3rem;
+  color: var(--text-primary);
+}
+
+.elf-experience {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.risk-badge {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border: 1px solid;
+}
+
+.risk-badge.low {
+  background: rgba(152, 255, 152, 0.1);
+  border-color: rgba(152, 255, 152, 0.3);
+}
+
+.risk-badge.medium {
+  background: rgba(255, 215, 0, 0.1);
+  border-color: rgba(255, 215, 0, 0.3);
+}
+
+.risk-badge.high {
+  background: rgba(196, 30, 58, 0.1);
+  border-color: rgba(196, 30, 58, 0.3);
+}
+
+.pitch-content {
+  margin-bottom: 1.5rem;
+}
+
+.startup-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.startup-name {
+  font-size: 1.75rem;
+  color: var(--gold);
+  margin: 0;
+}
+
+.startup-category {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  background: var(--bg-secondary);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.startup-tagline {
+  font-family: 'Baloo 2', cursive;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--mint);
+  margin-bottom: 1rem;
+}
+
+.startup-description {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.pitch-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.metric-card.full-width {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+}
+
+.metric-card.full-width .metric-info {
+  flex-direction: row;
+  gap: 0.75rem;
+}
+
+.metric-icon {
+  font-size: 1.25rem;
+}
+
+.metric-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.metric-card .metric-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.metric-card .metric-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.metric-bar {
+  height: 4px;
+  background: var(--bg-primary);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.metric-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.metric-bar-fill.mint {
+  background: linear-gradient(90deg, var(--mint-dim), var(--mint));
+}
+
+.metric-bar-fill.gold {
+  background: linear-gradient(90deg, var(--gold-dim), var(--gold));
+}
+
+.pitch-deal {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.05), rgba(152, 255, 152, 0.05));
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+.deal-info {
+  display: flex;
+  justify-content: space-around;
+}
+
+.deal-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.deal-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.deal-value {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.pitch-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.action-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.action-btn .btn-icon {
+  font-size: 1.75rem;
+}
+
+.action-btn .btn-text {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.action-btn.invest {
+  background: linear-gradient(135deg, var(--mint-dim), #3D8B40);
+  color: white;
+  border: 2px solid var(--mint);
+}
+
+.action-btn.invest:hover:not(:disabled) {
+  box-shadow: var(--shadow-glow-mint);
+  background: linear-gradient(135deg, var(--mint), #4CAF50);
+}
+
+.action-btn.pass {
+  background: linear-gradient(135deg, #8B0000, var(--red));
+  color: white;
+  border: 2px solid var(--red);
+}
+
+.action-btn.pass:hover:not(:disabled) {
+  box-shadow: var(--shadow-glow-red);
+  background: linear-gradient(135deg, var(--red), var(--red-bright));
+}
+
+.action-btn.question {
+  background: linear-gradient(135deg, var(--gold-dim), #CC9900);
+  color: var(--bg-primary);
+  border: 2px solid var(--gold);
+}
+
+.action-btn.question:hover:not(:disabled) {
+  box-shadow: var(--shadow-glow-gold);
+  background: linear-gradient(135deg, var(--gold), #FFE066);
+}
+

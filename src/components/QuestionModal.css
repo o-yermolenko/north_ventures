@@ -1,0 +1,189 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 2rem;
+}
+
+.modal-content {
+  max-width: 600px;
+  width: 100%;
+  padding: 2rem;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.modal-header h2 {
+  font-size: 1.75rem;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.modal-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.qa-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.question-bubble {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.question-bubble.santa {
+  flex-direction: row;
+}
+
+.question-bubble.elf {
+  flex-direction: row-reverse;
+}
+
+.bubble-avatar {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.bubble-content {
+  background: var(--bg-secondary);
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  flex: 1;
+}
+
+.question-bubble.santa .bubble-content {
+  border: 1px solid rgba(196, 30, 58, 0.3);
+  border-bottom-left-radius: 4px;
+}
+
+.question-bubble.elf .bubble-content {
+  border: 1px solid rgba(152, 255, 152, 0.3);
+  border-bottom-right-radius: 4px;
+}
+
+.bubble-label {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.bubble-content p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.modal-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.hint-icon {
+  font-size: 1.5rem;
+}
+
+.modal-hint p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.risk-text {
+  font-weight: 600;
+  margin-left: 0.5rem;
+}
+
+.risk-text.low {
+  color: var(--mint);
+}
+
+.risk-text.medium {
+  color: var(--gold);
+}
+
+.risk-text.high {
+  color: var(--red);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.modal-btn {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.modal-btn.invest {
+  background: var(--mint-dim);
+  color: white;
+  border: 2px solid var(--mint);
+}
+
+.modal-btn.invest:hover {
+  background: var(--mint);
+  box-shadow: var(--shadow-glow-mint);
+}
+
+.modal-btn.pass {
+  background: var(--red);
+  color: white;
+  border: 2px solid var(--red-bright);
+}
+
+.modal-btn.pass:hover {
+  background: var(--red-bright);
+  box-shadow: var(--shadow-glow-red);
+}
+
+.modal-btn.close {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  border: 2px solid var(--text-muted);
+}
+
+.modal-btn.close:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+@media (max-width: 600px) {
+  .modal-actions {
+    flex-direction: column;
+  }
+}
+

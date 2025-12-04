@@ -1,0 +1,236 @@
+.game-over {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.game-over-content {
+  max-width: 600px;
+  width: 100%;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.grade-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.grade-emoji {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.grade-badge {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1rem;
+  background: linear-gradient(135deg, var(--gold), var(--gold-dim));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 
+    0 0 30px rgba(255, 215, 0, 0.4),
+    inset 0 0 20px rgba(255, 255, 255, 0.2);
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.grade-letter {
+  font-family: 'Mountains of Christmas', cursive;
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--bg-primary);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.grade-label {
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin: 0;
+}
+
+.results-section {
+  margin-bottom: 2rem;
+}
+
+.results-title {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.result-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  text-align: left;
+}
+
+.result-icon {
+  font-size: 1.5rem;
+}
+
+.result-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.result-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.result-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.deals-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.deals-stat {
+  text-align: center;
+}
+
+.deals-number {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 2rem;
+  font-weight: 600;
+  display: block;
+}
+
+.deals-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.deals-divider {
+  font-size: 2rem;
+  color: var(--text-muted);
+}
+
+.portfolio-review {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.portfolio-review h3 {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.portfolio-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.no-investments {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.portfolio-review-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: var(--bg-primary);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid;
+}
+
+.portfolio-review-item.success {
+  border-color: var(--mint);
+}
+
+.portfolio-review-item.failed {
+  border-color: var(--red);
+}
+
+.portfolio-review-item .item-emoji {
+  font-size: 1.25rem;
+}
+
+.portfolio-review-item .item-name {
+  flex: 1;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.portfolio-review-item .item-result {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.play-again-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--red), #8B0000);
+  color: white;
+  border: 2px solid var(--red-bright);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+}
+
+.play-again-btn:hover {
+  background: linear-gradient(135deg, var(--red-bright), var(--red));
+  box-shadow: var(--shadow-glow-red);
+}
+
+.play-again-btn span {
+  font-size: 1.5rem;
+}
+
+@media (max-width: 500px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deals-summary {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .deals-divider {
+    display: none;
+  }
+}
+
